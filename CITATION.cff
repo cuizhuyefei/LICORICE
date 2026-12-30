@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the LICORICE paper below."
+title: "LICORICE: Label-Efficient Concept-Based Interpretable Reinforcement Learning"
+type: software
+repository-code: "https://github.com/cuizhuyefei/LICORICE"
+authors:
+  - given-names: Zhuorui
+    family-names: Ye
+  - given-names: Stephanie
+    family-names: Milani
+  - given-names: Geoffrey J.
+    family-names: Gordon
+  - given-names: Fei
+    family-names: Fang
+keywords:
+  - interpretable reinforcement learning
+  - concept bottleneck models
+  - explainable AI
+  - active learning
+preferred-citation:
+  type: conference-paper
+  title: "LICORICE: Label-Efficient Concept-Based Interpretable Reinforcement Learning"
+  authors:
+    - given-names: Zhuorui
+      family-names: Ye
+    - given-names: Stephanie
+      family-names: Milani
+    - given-names: Geoffrey J.
+      family-names: Gordon
+    - given-names: Fei
+      family-names: Fang
+  conference:
+    name: "International Conference on Learning Representations (ICLR 2025)"
+  year: 2025
+  url: "https://arxiv.org/abs/2407.15786"
