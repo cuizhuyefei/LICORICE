@@ -63,13 +63,11 @@ To run baselines, you only need to change the arguments to the training scripts.
 If you find this code useful, please consider citing our paper:
 
 ```bibtex
-@misc{ye2024conceptbasedinterpretablereinforcementlearning,
-      title={Concept-Based Interpretable Reinforcement Learning with Limited to No Human Labels}, 
-      author={Zhuorui Ye and Stephanie Milani and Geoffrey J. Gordon and Fei Fang},
-      year={2024},
-      eprint={2407.15786},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2407.15786}, 
+@inproceedings{ye2025licorice,
+  title={{LICORICE}: Label-Efficient Concept-Based Interpretable Reinforcement Learning},
+  author={Zhuorui Ye and Stephanie Milani and Geoffrey J. Gordon and Fei Fang},
+  booktitle={The Thirteenth International Conference on Learning Representations},
+  year={2025},
+  url={https://openreview.net/forum?id=Mjn53GtMxi}
 }
 ```
